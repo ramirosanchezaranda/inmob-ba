@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexo Propiedades BA — Landing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar"><div class="container nav"><a class="brand" href="#">Nexo Propiedades BA</a><div class="actions"><a class="btn ghost" href="propiedades/index.html">Propiedades</a><a class="btn" href="#cta">Quiero asesoría</a></div></div></header>
+
+  <section class="hero-video" aria-label="Hero inmobiliaria premium">
+    <video autoplay muted loop playsinline preload="metadata" poster="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1800&q=80">
+      <source src="https://cdn.coverr.co/videos/coverr-modern-house-with-pool-1579/1080p.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content container reveal show">
+      <p class="eyebrow">Inmobiliaria en Buenos Aires</p>
+      <h1>Vendé, comprá o alquilá con estrategia premium.</h1>
+      <h2>Propiedades curadas + asesoría comercial en menos de 1 hora hábil.</h2>
+      <div class="actions"><a class="btn" href="#cta">Hablar con asesor</a><a class="btn ghost" href="#destacadas">Ver destacadas</a></div>
+    </div>
+  </section>
+
+  <main class="container landing">
+    <section id="destacadas" class="cards reveal">
+      <a class="card" href="propiedades/palermo-3amb.html"><img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80"><div class="card-b"><span class="pill">VENTA</span><h3>Palermo · 3 amb</h3><p>82m² · balcón corrido</p><strong>USD 245.000</strong></div></a>
+      <a class="card" href="propiedades/belgrano-4amb.html"><img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1200&q=80"><div class="card-b"><span class="pill">VENTA</span><h3>Belgrano · 4 amb</h3><p>118m² · cochera</p><strong>USD 330.000</strong></div></a>
+      <a class="card" href="propiedades/nordelta-casa.html"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"><div class="card-b"><span class="pill">VENTA</span><h3>Nordelta · Casa 5 amb</h3><p>320m² · jardín y pileta</p><strong>USD 590.000</strong></div></a>
+    </section>
+
+    <section class="testimonials show">
+      <header class="testimonials-head">
+        <p class="eyebrow dark">Testimonios reales</p>
+        <h2>Clientes que cerraron mejor, más rápido.</h2>
+      </header>
+      <div class="testimonials-grid">
+        <article class="testimonial-item"><p>“Vendimos en 23 días con una estrategia impecable.”</p><span>— Mariana P., Palermo</span></article>
+        <article class="testimonial-item"><p>“Filtraron visitas y negociaron mejor precio de cierre.”</p><span>— Ignacio R., Belgrano</span></article>
+        <article class="testimonial-item"><p>“Compramos con acompañamiento total hasta escritura.”</p><span>— Laura y Tomás, Nordelta</span></article>
+      </div>
+    </section>
+
+    <section id="cta" class="cta reveal">
+      <h2>¿Querés vender o comprar?</h2>
+      <p>Decinos tu objetivo y te devolvemos plan de acción + valoración inicial.</p>
+      <form id="leadForm" class="form" novalidate>
+        <input name="nombre" placeholder="Nombre" required />
+        <input name="telefono" placeholder="WhatsApp (11XXXXXXXX)" required />
+        <select name="objetivo" required><option value="">Objetivo</option><option>Vender</option><option>Comprar</option><option>Alquilar</option></select>
+        <button class="btn" type="submit">Solicitar contacto</button>
+        <p id="msg" class="msg"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Nexo Propiedades BA</strong>
+        <p>Palermo · Belgrano · Recoleta · Puerto Madero</p>
+      </div>
+      <div>
+        <a href="#cta">Asesoría</a>
+        <a href="propiedades/index.html">Propiedades</a>
+        <a href="#">Privacidad</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body></html>

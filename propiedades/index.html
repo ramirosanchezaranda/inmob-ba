@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Propiedades — Nexo Propiedades BA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="topbar"><div class="container nav"><a class="brand" href="../index.html">Nexo Propiedades BA</a><a class="btn" href="../index.html#cta">Hablar con asesor</a></div></header>
+
+  <main class="container property-main">
+    <section class="panel">
+      <p class="eyebrow">Catálogo completo</p>
+      <h1>Propiedades disponibles</h1>
+      <p class="lead">Filtrá por operación, zona y precio. Más de 20 opciones activas.</p>
+    </section>
+
+    <section class="hero-index">
+      <img class="appear-up" src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1800&q=80" alt="Casa premium en Buenos Aires" />
+    </section>
+
+    <section class="filters">
+      <select id="fOp">
+        <option value="all">Operación: todas</option>
+        <option value="venta">Venta</option>
+        <option value="alquiler">Alquiler</option>
+      </select>
+      <select id="fZona">
+        <option value="all">Zona: todas</option>
+        <option>Palermo</option><option>Belgrano</option><option>Recoleta</option><option>Nordelta</option><option>Caballito</option><option>Puerto Madero</option>
+      </select>
+      <select id="fPrecio">
+        <option value="all">Precio: todos</option>
+        <option value="low">Hasta USD 200k</option>
+        <option value="mid">USD 200k - 400k</option>
+        <option value="high">Más de USD 400k</option>
+      </select>
+    </section>
+
+    <section id="propGrid" class="cards"></section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="propiedades.js"></script>
+</body>
+</html>
