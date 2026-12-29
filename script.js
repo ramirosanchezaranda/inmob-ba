@@ -11,8 +11,7 @@ form?.addEventListener('submit', (e) => {
   if (n.length < 3) return set('Nombre inválido', false);
   if (!validPhone(t)) return set('WhatsApp inválido (11XXXXXXXX)', false);
   if (!o) return set('Elegí objetivo', false);
-  set('✅ Solicitud enviada. Te contactamos en menos de 1 hora hábil.', true);
-  form.reset();
+  set('Tus datos están bien, pero el formulario todavía no está conectado: no se envió nada.', false);
 });
 
 function set(text, ok) {
