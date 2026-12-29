@@ -45,3 +45,6 @@
 .footer a{display:block;text-decoration:none;color:#374151;margin:4px 0}
 
 @media (max-width:940px){.cards,.form,.property-hero,.filters,.footer-inner{grid-template-columns:1fr;display:grid}.hero-video{min-height:84vh}.hero-content{padding-bottom:40px}.hero-index img{height:240px}.testimonials-grid{mask-image:none}}
+.nav .actions{margin-top:0}
+@media (max-width:640px){.actions{flex-wrap:wrap}.nav .btn{padding:0 12px;font-size:.85rem}.nav .actions{flex-wrap:nowrap}input,select{font-size:16px}}
+@media (max-width:380px){.nav .btn.ghost{display:none}}
